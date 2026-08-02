@@ -36,8 +36,8 @@ const http = require('http')
 // Web and Express
 const express = require('express')
 const app = express()
-const cors = require('cors')
-app.use(cors())
+// const cors = require('cors')
+// app.use(cors())
 
 const requestLogger = (request, response, next) => {
     console.log('Method:', request.method)
