@@ -1,3 +1,6 @@
 {
-    "folder-color.pathColors": []
+    "folder-color.pathColors": [],
+    "workbench.colorCustomizations": {
+        "editor.background": "#d3eeff"
+    }
 }
